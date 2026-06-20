@@ -1,0 +1,3 @@
+read_verilog -sv -formal -overwrite {workspace}/verilog/clk_div.v
+design -reset-vlog; proc;
+write_json {workspace}/netlist/clk_div.json

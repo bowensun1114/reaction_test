@@ -1,0 +1,7 @@
+{
+    "digital-ide.verilog.compile": "make",
+    "digital-ide.verilog.compileArgs": "sim",
+    "digital-ide.verilog.runArgs": "",
+    "digital-ide.verilog.wave": "make wave",
+    "terminal.integrated.defaultProfile.linux": "bash"
+}

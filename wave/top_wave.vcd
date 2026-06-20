@@ -1,0 +1,1120 @@
+$date
+	Thu Jun  4 01:00:08 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_reaction_tester_top $end
+$var wire 8 ! seg [7:0] $end
+$var wire 3 " led [2:0] $end
+$var wire 1 # beep $end
+$var wire 4 $ an [3:0] $end
+$var reg 1 % clk_50m $end
+$var reg 1 & react_key $end
+$var reg 1 ' rst_n $end
+$var reg 1 ( start_key $end
+$scope module uut $end
+$var wire 1 % clk_50m $end
+$var wire 1 & react_key $end
+$var wire 1 ' rst_n $end
+$var wire 1 ( start_key $end
+$var wire 1 ) valid_out $end
+$var wire 4 * thou [3:0] $end
+$var wire 4 + tens [3:0] $end
+$var wire 1 , start_pulse $end
+$var wire 8 - seg3 [7:0] $end
+$var wire 8 . seg2 [7:0] $end
+$var wire 8 / seg1 [7:0] $end
+$var wire 8 0 seg0 [7:0] $end
+$var wire 8 1 seg [7:0] $end
+$var wire 1 2 react_pulse $end
+$var wire 1 3 rand_timeout $end
+$var wire 1 4 rand_en $end
+$var wire 4 5 ones [3:0] $end
+$var wire 13 6 meas_value [12:0] $end
+$var wire 1 7 meas_en $end
+$var wire 1 8 meas_clr $end
+$var wire 3 9 led [2:0] $end
+$var wire 4 : hund [3:0] $end
+$var wire 1 ; en_1ms $end
+$var wire 13 < disp_value [12:0] $end
+$var wire 3 = disp_mode [2:0] $end
+$var wire 1 > disp_fail $end
+$var wire 13 ? debug_state [12:0] $end
+$var wire 1 # beep $end
+$var wire 4 @ bcd3 [3:0] $end
+$var wire 4 A bcd2 [3:0] $end
+$var wire 4 B bcd1 [3:0] $end
+$var wire 4 C bcd0 [3:0] $end
+$var wire 13 D avg_value [12:0] $end
+$var wire 2 E avg_cnt [1:0] $end
+$var wire 4 F an [3:0] $end
+$var reg 16 G bcd_concat [15:0] $end
+$scope module u_avg_calc $end
+$var wire 1 ' rst_n $end
+$var wire 1 ) valid $end
+$var wire 13 H current_time [12:0] $end
+$var wire 1 ; clk $end
+$var reg 13 I avg_value [12:0] $end
+$var reg 2 J cnt [1:0] $end
+$var integer 32 K i [31:0] $end
+$upscope $end
+$scope module u_beep_light $end
+$var wire 1 ' rst_n $end
+$var wire 3 L state [2:0] $end
+$var wire 1 ) valid $end
+$var wire 1 ; clk_1khz $end
+$var reg 1 # beep $end
+$var reg 3 M led [2:0] $end
+$var reg 10 N pwm_cnt [9:0] $end
+$var reg 10 O pwm_duty [9:0] $end
+$var reg 10 P pwm_period [9:0] $end
+$upscope $end
+$scope module u_clk_div $end
+$var wire 1 % clk_50m $end
+$var wire 1 ' rst_n $end
+$var reg 16 Q cnt [15:0] $end
+$var reg 1 ; en_1ms $end
+$upscope $end
+$scope module u_deb_react $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 & key_in $end
+$var wire 1 ' rst_n $end
+$var parameter 32 R DELAY_MS $end
+$var reg 5 S cnt [4:0] $end
+$var reg 1 2 key_out $end
+$var reg 1 T key_prev $end
+$var reg 1 U key_sync $end
+$upscope $end
+$scope module u_deb_start $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 ( key_in $end
+$var wire 1 ' rst_n $end
+$var parameter 32 V DELAY_MS $end
+$var reg 5 W cnt [4:0] $end
+$var reg 1 , key_out $end
+$var reg 1 X key_prev $end
+$var reg 1 Y key_sync $end
+$upscope $end
+$scope module u_display $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 ' rst_n $end
+$var wire 8 Z data3 [7:0] $end
+$var wire 8 [ data2 [7:0] $end
+$var wire 8 \ data1 [7:0] $end
+$var wire 8 ] data0 [7:0] $end
+$var reg 4 ^ an [3:0] $end
+$var reg 2 _ scan_cnt [1:0] $end
+$var reg 8 ` seg [7:0] $end
+$upscope $end
+$scope module u_fsm $end
+$var wire 2 a avg_cnt [1:0] $end
+$var wire 13 b avg_value [12:0] $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 2 react_pulse $end
+$var wire 1 ' rst_n $end
+$var wire 1 , start_pulse $end
+$var wire 1 3 rand_timeout $end
+$var wire 13 c meas_value [12:0] $end
+$var wire 13 d debug_state [12:0] $end
+$var parameter 4 e CHECK $end
+$var parameter 4 f DISP_AVG $end
+$var parameter 4 g DISP_RESULT $end
+$var parameter 4 h IDLE $end
+$var parameter 4 i RAND_WAIT $end
+$var parameter 4 j REACT_PRESS $end
+$var parameter 4 k REACT_READY $end
+$var reg 13 l current_time [12:0] $end
+$var reg 1 > disp_fail $end
+$var reg 3 m disp_mode [2:0] $end
+$var reg 13 n disp_value [12:0] $end
+$var reg 1 8 meas_clr $end
+$var reg 1 7 meas_en $end
+$var reg 4 o next_state [3:0] $end
+$var reg 1 4 rand_en $end
+$var reg 4 p state [3:0] $end
+$var reg 1 ) valid_out $end
+$upscope $end
+$scope module u_measure_timer $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 8 clr $end
+$var wire 1 7 en $end
+$var wire 1 ' rst_n $end
+$var reg 13 q value [12:0] $end
+$upscope $end
+$scope module u_rand_delay $end
+$var wire 1 ; clk_1ms $end
+$var wire 1 4 en $end
+$var wire 1 ' rst_n $end
+$var reg 13 r cur_cnt [12:0] $end
+$var reg 16 s lfsr [15:0] $end
+$var reg 13 t target_cnt [12:0] $end
+$var reg 1 3 timeout $end
+$upscope $end
+$scope module u_seg0 $end
+$var wire 4 u bcd [3:0] $end
+$var reg 8 v seg [7:0] $end
+$upscope $end
+$scope module u_seg1 $end
+$var wire 4 w bcd [3:0] $end
+$var reg 8 x seg [7:0] $end
+$upscope $end
+$scope module u_seg2 $end
+$var wire 4 y bcd [3:0] $end
+$var reg 8 z seg [7:0] $end
+$upscope $end
+$scope module u_seg3 $end
+$var wire 4 { bcd [3:0] $end
+$var reg 8 | seg [7:0] $end
+$upscope $end
+$upscope $end
+$scope task press $end
+$var reg 1 } key $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 k
+b11 j
+b1 i
+b0 h
+b101 g
+b110 f
+b100 e
+b10100 V
+b10100 R
+$end
+#0
+$dumpvars
+x}
+b11111111 |
+b1010 {
+b11111111 z
+b1010 y
+b11111111 x
+b1010 w
+b11111111 v
+b1010 u
+b111110100 t
+b1010110011100001 s
+b0 r
+b0 q
+b0 p
+b0 o
+b0 n
+b0 m
+b0 l
+b0 d
+b0 c
+b0 b
+b0 a
+b11111111 `
+b0 _
+b1111 ^
+b11111111 ]
+b11111111 \
+b11111111 [
+b11111111 Z
+1Y
+1X
+b0 W
+1U
+1T
+b0 S
+b0 Q
+b0 P
+b0 O
+b0 N
+b0 M
+b0 L
+b11 K
+b0 J
+b0 I
+b0 H
+b1010101010101010 G
+b1111 F
+b0 E
+b0 D
+b1010 C
+b1010 B
+b1010 A
+b1010 @
+b0 ?
+0>
+b0 =
+b0 <
+0;
+b0 :
+b0 9
+08
+07
+b0 6
+b0 5
+04
+03
+02
+b11111111 1
+b11111111 0
+b11111111 /
+b11111111 .
+b11111111 -
+0,
+b0 +
+b0 *
+0)
+1(
+0'
+1&
+0%
+b1111 $
+0#
+b0 "
+b11111111 !
+$end
+#10000
+1%
+#20000
+0%
+#30000
+1%
+#40000
+0%
+#50000
+1%
+#60000
+0%
+#70000
+1%
+#80000
+0%
+#90000
+1%
+#100000
+0%
+1'
+#110000
+b1 Q
+1%
+#120000
+0%
+#130000
+b10 Q
+1%
+#140000
+0%
+#150000
+b11 Q
+1%
+#160000
+0%
+#170000
+b100 Q
+1%
+#180000
+0%
+#190000
+b101 Q
+1%
+#200000
+0%
+0}
+#210000
+b110 Q
+1%
+#220000
+0%
+1}
+#230000
+b111 Q
+1%
+#240000
+0%
+#250000
+b1000 Q
+1%
+#260000
+0%
+#270000
+b1001 Q
+1%
+#280000
+0%
+#290000
+b1010 Q
+1%
+#300000
+0%
+#310000
+b1011 Q
+1%
+#320000
+0%
+#330000
+b1100 Q
+1%
+#340000
+0%
+#350000
+b1101 Q
+1%
+#360000
+0%
+#370000
+b1110 Q
+1%
+#380000
+0%
+#390000
+b1111 Q
+1%
+#400000
+0%
+#410000
+b10000 Q
+1%
+#420000
+0%
+#430000
+b10001 Q
+1%
+#440000
+0%
+#450000
+b10010 Q
+1%
+#460000
+0%
+#470000
+b10011 Q
+1%
+#480000
+0%
+#490000
+b10100 Q
+1%
+#500000
+0%
+#510000
+b10101 Q
+1%
+#520000
+0%
+#530000
+b10110 Q
+1%
+#540000
+0%
+0}
+#550000
+b10111 Q
+1%
+#560000
+0%
+1}
+#570000
+b11000 Q
+1%
+#580000
+0%
+#590000
+b11001 Q
+1%
+#600000
+0%
+#610000
+b11010 Q
+1%
+#620000
+0%
+#630000
+b11011 Q
+1%
+#640000
+0%
+#650000
+b11100 Q
+1%
+#660000
+0%
+#670000
+b11101 Q
+1%
+#680000
+0%
+#690000
+b11110 Q
+1%
+#700000
+0%
+#710000
+b11111 Q
+1%
+#720000
+0%
+#730000
+b100000 Q
+1%
+#740000
+0%
+#750000
+b100001 Q
+1%
+#760000
+0%
+#770000
+b100010 Q
+1%
+#780000
+0%
+#790000
+b100011 Q
+1%
+#800000
+0%
+#810000
+b100100 Q
+1%
+#820000
+0%
+#830000
+b100101 Q
+1%
+#840000
+0%
+#850000
+b100110 Q
+1%
+#860000
+0%
+#870000
+b100111 Q
+1%
+#880000
+0%
+#890000
+b101000 Q
+1%
+#900000
+0%
+#910000
+b101001 Q
+1%
+#920000
+0%
+#930000
+b101010 Q
+1%
+#940000
+0%
+#950000
+b101011 Q
+1%
+#960000
+0%
+#970000
+b101100 Q
+1%
+#980000
+0%
+#990000
+b101101 Q
+1%
+#1000000
+0%
+#1010000
+b101110 Q
+1%
+#1020000
+0%
+#1030000
+b101111 Q
+1%
+#1040000
+0%
+#1050000
+b110000 Q
+1%
+#1060000
+0%
+#1070000
+b110001 Q
+1%
+#1080000
+0%
+0}
+#1090000
+b110010 Q
+1%
+#1100000
+0%
+1}
+#1110000
+b110011 Q
+1%
+#1120000
+0%
+#1130000
+b110100 Q
+1%
+#1140000
+0%
+#1150000
+b110101 Q
+1%
+#1160000
+0%
+#1170000
+b110110 Q
+1%
+#1180000
+0%
+#1190000
+b110111 Q
+1%
+#1200000
+0%
+#1210000
+b111000 Q
+1%
+#1220000
+0%
+#1230000
+b111001 Q
+1%
+#1240000
+0%
+#1250000
+b111010 Q
+1%
+#1260000
+0%
+#1270000
+b111011 Q
+1%
+#1280000
+0%
+#1290000
+b111100 Q
+1%
+#1300000
+0%
+#1310000
+b111101 Q
+1%
+#1320000
+0%
+#1330000
+b111110 Q
+1%
+#1340000
+0%
+#1350000
+b111111 Q
+1%
+#1360000
+0%
+#1370000
+b1000000 Q
+1%
+#1380000
+0%
+#1390000
+b1000001 Q
+1%
+#1400000
+0%
+#1410000
+b1000010 Q
+1%
+#1420000
+0%
+#1430000
+b1000011 Q
+1%
+#1440000
+0%
+#1450000
+b1000100 Q
+1%
+#1460000
+0%
+#1470000
+b1000101 Q
+1%
+#1480000
+0%
+#1490000
+b1000110 Q
+1%
+#1500000
+0%
+#1510000
+b1000111 Q
+1%
+#1520000
+0%
+#1530000
+b1001000 Q
+1%
+#1540000
+0%
+#1550000
+b1001001 Q
+1%
+#1560000
+0%
+#1570000
+b1001010 Q
+1%
+#1580000
+0%
+#1590000
+b1001011 Q
+1%
+#1600000
+0%
+#1610000
+b1001100 Q
+1%
+#1620000
+0%
+0}
+#1630000
+b1001101 Q
+1%
+#1640000
+0%
+1}
+#1650000
+b1001110 Q
+1%
+#1660000
+0%
+0}
+#1670000
+b1001111 Q
+1%
+#1680000
+0%
+1}
+#1690000
+b1010000 Q
+1%
+#1700000
+0%
+#1710000
+b1010001 Q
+1%
+#1720000
+0%
+#1730000
+b1010010 Q
+1%
+#1740000
+0%
+#1750000
+b1010011 Q
+1%
+0}
+#1760000
+0%
+#1770000
+b1010100 Q
+1%
+1}
+#1780000
+0%
+#1790000
+b1010101 Q
+1%
+#1800000
+0%
+#1810000
+b1010110 Q
+1%
+#1820000
+0%
+#1830000
+b1010111 Q
+1%
+#1840000
+0%
+#1850000
+b1011000 Q
+1%
+#1860000
+0%
+#1870000
+b1011001 Q
+1%
+#1880000
+0%
+#1890000
+b1011010 Q
+1%
+#1900000
+0%
+#1910000
+b1011011 Q
+1%
+#1920000
+0%
+#1930000
+b1011100 Q
+1%
+#1940000
+0%
+#1950000
+b1011101 Q
+1%
+#1960000
+0%
+#1970000
+b1011110 Q
+1%
+#1980000
+0%
+#1990000
+b1011111 Q
+1%
+#2000000
+0%
+#2010000
+b1100000 Q
+1%
+#2020000
+0%
+#2030000
+b1100001 Q
+1%
+#2040000
+0%
+#2050000
+b1100010 Q
+1%
+#2060000
+0%
+#2070000
+b1100011 Q
+1%
+#2080000
+0%
+#2090000
+b1100100 Q
+1%
+#2100000
+0%
+#2110000
+b1100101 Q
+1%
+#2120000
+0%
+#2130000
+b1100110 Q
+1%
+#2140000
+0%
+#2150000
+b1100111 Q
+1%
+#2160000
+0%
+#2170000
+b1101000 Q
+1%
+#2180000
+0%
+#2190000
+b1101001 Q
+1%
+#2200000
+0%
+#2210000
+b1101010 Q
+1%
+#2220000
+0%
+#2230000
+b1101011 Q
+1%
+#2240000
+0%
+#2250000
+b1101100 Q
+1%
+#2260000
+0%
+#2270000
+b1101101 Q
+1%
+#2280000
+0%
+#2290000
+b1101110 Q
+1%
+0}
+#2300000
+0%
+#2310000
+b1101111 Q
+1%
+1}
+#2320000
+0%
+#2330000
+b1110000 Q
+1%
+#2340000
+0%
+#2350000
+b1110001 Q
+1%
+#2360000
+0%
+#2370000
+b1110010 Q
+1%
+#2380000
+0%
+#2390000
+b1110011 Q
+1%
+#2400000
+0%
+#2410000
+b1110100 Q
+1%
+#2420000
+0%
+#2430000
+b1110101 Q
+1%
+#2440000
+0%
+#2450000
+b1110110 Q
+1%
+#2460000
+0%
+#2470000
+b1110111 Q
+1%
+#2480000
+0%
+#2490000
+b1111000 Q
+1%
+#2500000
+0%
+#2510000
+b1111001 Q
+1%
+#2520000
+0%
+#2530000
+b1111010 Q
+1%
+#2540000
+0%
+#2550000
+b1111011 Q
+1%
+#2560000
+0%
+#2570000
+b1111100 Q
+1%
+#2580000
+0%
+#2590000
+b1111101 Q
+1%
+#2600000
+0%
+#2610000
+b1111110 Q
+1%
+#2620000
+0%
+#2630000
+b1111111 Q
+1%
+#2640000
+0%
+#2650000
+b10000000 Q
+1%
+#2660000
+0%
+#2670000
+b10000001 Q
+1%
+#2680000
+0%
+#2690000
+b10000010 Q
+1%
+#2700000
+0%
+#2710000
+b10000011 Q
+1%
+#2720000
+0%
+#2730000
+b10000100 Q
+1%
+#2740000
+0%
+#2750000
+b10000101 Q
+1%
+#2760000
+0%
+#2770000
+b10000110 Q
+1%
+#2780000
+0%
+#2790000
+b10000111 Q
+1%
+#2800000
+0%
+#2810000
+b10001000 Q
+1%
+#2820000
+0%
+#2830000
+b10001001 Q
+1%
+#2840000
+0%
+#2850000
+b10001010 Q
+1%
+#2860000
+0%
+#2870000
+b10001011 Q
+1%
+#2880000
+0%
+#2890000
+b10001100 Q
+1%
+#2900000
+0%
+#2910000
+b10001101 Q
+1%
+#2920000
+0%
+#2930000
+b10001110 Q
+1%
+#2940000
+0%
+#2950000
+b10001111 Q
+1%
+#2960000
+0%
+#2970000
+b10010000 Q
+1%
+#2980000
+0%
+#2990000
+b10010001 Q
+1%
+#3000000
+0%
+#3010000
+b10010010 Q
+1%
+#3020000
+0%
+#3030000
+b10010011 Q
+1%
+#3040000
+0%
+#3050000
+b10010100 Q
+1%
+#3060000
+0%
+#3070000
+b10010101 Q
+1%
+#3080000
+0%
+#3090000
+b10010110 Q
+1%
+#3100000
+0%
+#3110000
+b10010111 Q
+1%
+#3120000
+0%
+#3130000
+b10011000 Q
+1%
+#3140000
+0%
+#3150000
+b10011001 Q
+1%
+#3160000
+0%
+#3170000
+b10011010 Q
+1%
+#3180000
+0%
+#3190000
+b10011011 Q
+1%
+#3200000
+0%
+#3210000
+b10011100 Q
+1%
+#3220000
+0%
+#3230000
+b10011101 Q
+1%
+#3240000
+0%
+#3250000
+b10011110 Q
+1%
+#3260000
+0%
+#3270000
+b10011111 Q
+1%
+#3280000
+0%
+#3290000
+b10100000 Q
+1%
+#3300000
+0%
+#3310000
+b10100001 Q
+1%
+#3320000
+0%
+#3330000
+b10100010 Q
+1%

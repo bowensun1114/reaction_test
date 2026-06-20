@@ -1,0 +1,136 @@
+$date
+	Thu Jun  4 00:02:06 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_avg_calc $end
+$var wire 13 ! avg_value [12:0] $end
+$var reg 1 " clk $end
+$var reg 13 # current_time [12:0] $end
+$var reg 1 $ rst_n $end
+$var reg 1 % valid $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 13 & current_time [12:0] $end
+$var wire 1 $ rst_n $end
+$var wire 1 % valid $end
+$var reg 13 ' avg_value [12:0] $end
+$var reg 2 ( cnt [1:0] $end
+$var integer 32 ) i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11 )
+b0 (
+b0 '
+b0 &
+0%
+0$
+b0 #
+0"
+b0 !
+$end
+#5000
+b11 )
+1"
+#10000
+0"
+#15000
+1"
+1$
+#20000
+0"
+#25000
+1"
+#30000
+0"
+#35000
+b1 (
+b100101100 !
+b100101100 '
+b100101100 #
+b100101100 &
+1%
+1"
+#40000
+0"
+#45000
+0%
+1"
+#50000
+0"
+#55000
+b101011110 !
+b101011110 '
+b10 (
+b110010000 #
+b110010000 &
+1%
+1"
+#60000
+0"
+#65000
+0%
+1"
+#70000
+0"
+#75000
+b110010000 !
+b110010000 '
+b11 (
+b111110100 #
+b111110100 &
+1%
+1"
+#80000
+0"
+#85000
+0%
+1"
+#90000
+0"
+#95000
+b111110100 !
+b111110100 '
+b1001011000 #
+b1001011000 &
+1%
+1"
+#100000
+0"
+#105000
+0%
+1"
+#110000
+0"
+#115000
+1"
+#120000
+0"
+#125000
+1"
+#130000
+0"
+#135000
+1"
+#140000
+0"
+#145000
+1"
+#150000
+0"
+#155000
+1"
+#160000
+0"
+#165000
+1"

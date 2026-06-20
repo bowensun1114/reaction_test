@@ -1,0 +1,4 @@
+read_verilog -sv -formal -overwrite {workspace}/verilog/debounce.v
+read_verilog -sv -formal -overwrite {workspace}/testbench/tb_debounce.v
+design -reset-vlog; proc;
+write_json {workspace}/netlist/tb_debounce.json
